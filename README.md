@@ -4,7 +4,6 @@ Requirements
 - JDK 17 or later
 - Maven
 - Google Chrome
-
 How to run
 1. Download or clone this repository.
 2. Open a terminal in the folder that contains `pom.xml`.
